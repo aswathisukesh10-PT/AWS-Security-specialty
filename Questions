@@ -1,0 +1,12 @@
+1. Who can access? → IAM
+2. How is data protected? → KMS / Encryption
+3. How is the network protected? → VPC / SG / NACL / WAF / Shield
+4. How do we detect attacks? → GuardDuty / Inspector / Macie
+5. How do we investigate? → Detective / CloudTrail / Logs
+6. How do we respond? → Incident Response / EventBridge / Lambda / SSM
+7. How do we secure applications? → WAF / API Gateway / Cognito
+8. How do we operate security at scale? → Security Hub / Organizations
+9. How do we remain compliant? → Config / Audit Manager / Artifact
+10. How do we recover? → Backup / DR / RTO / RPO
+11. How do we design securely? → Defense in Depth / Zero Trust / Least Privilege
+12. Can we distinguish similar services? → Exam scenario questions
