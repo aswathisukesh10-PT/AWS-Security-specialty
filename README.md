@@ -1,7 +1,7 @@
 AWS-Security-Specialty-SCS-C03/
 │
 ├── README.md
-│
+│```mermaid
 ├── 01-Detection/
 │   ├── 01-Monitoring.md
 │   ├── 02-Security-Detection.md
@@ -45,3 +45,4 @@ AWS-Security-Specialty-SCS-C03/
     ├── 04-Secure-Deployment.md
     ├── 05-Compliance.md
     └── 06-Resource-Sharing.md
+```
